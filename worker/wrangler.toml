@@ -9,6 +9,13 @@ routes = [
   { pattern = "wealthviewlounge.com/api/*", zone_name = "wealthviewlounge.com" }
 ]
 
+# Workers Logs (dashboard → Observability). Keep in sync with the dashboard, or a deploy turns it off.
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
+
 [[d1_databases]]
 binding = "DB"
 database_name = "talkflip-stats"
